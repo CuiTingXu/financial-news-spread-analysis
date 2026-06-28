@@ -1,0 +1,15 @@
+=== Assignment 2 Summary (auto-generated) ===
+
+Step 3 best combination (by validation silhouette):
+ step space method  silhouette  davies_bouldin  calinski_harabasz  stability_mean_ari  n_clusters  avg_loglik          bic        aic  n_components
+    3   PCA     em    0.441176        0.903654        5915.605811            0.991646         NaN   -2.897631 46791.366962 46714.4297           2.0
+
+Step 4 results saved: outputs/step4_nn_on_dr/nn_on_dr_summary.csv
+Step 2 representation metrics saved: outputs/representation_metrics.csv
+Step 5 results saved: outputs/step5_nn_with_cluster_features/nn_with_cluster_features_summary.csv
+
+Step 4 includes baseline NN on ORIGINAL features for comparison.
+
+Step 5 comparison setup:
+- KMeans feature: categorical 'kmeans_cluster' -> one-hot via NN.build_preprocessor
+- EM feature: soft assignments 'em_proba_0..M-1' appended as numeric features

@@ -1,0 +1,4 @@
+method,n_components,pca_cum_explained_var,pca_recon_mse_val,ica_mean_abs_excess_kurtosis_val,rp_pairwise_dist_corr_val
+PCA,2,0.11106779427176743,0.8950776032269243,,
+ICA,2,,,0.26123213409855084,
+RP,2,,,,0.3029231595571335
